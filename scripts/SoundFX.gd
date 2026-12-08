@@ -15,6 +15,12 @@ func _ready() -> void:
 	player.play()
 	playback = player.get_stream_playback() as AudioStreamGeneratorPlayback
 
+func _input(event: InputEvent) -> void:
+	if player != null and not player.playing:
+		if event is InputEventKey or event is InputEventMouseButton:
+			player.play()
+			playback = player.get_stream_playback() as AudioStreamGeneratorPlayback
+
 func play_sfx(sfx_name: String) -> void:
 	if player == null:
 		return

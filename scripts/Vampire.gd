@@ -182,9 +182,11 @@ func _setup_character_sprite(character_name: String) -> void:
 			var frame_index: int = 0
 			while true:
 				var frame_path: String = "res://assets/vampire-manor-v0/art/characters/%s/animations/%s/%s/%03d.png" % [character_name, action, direction, frame_index]
-				if not ResourceLoader.exists(frame_path):
+				if not ResourceLoader.exists(frame_path) and not ResourceLoader.exists(frame_path + ".import"):
 					break
 				var frame_texture: Texture2D = load(frame_path)
+				if frame_texture == null:
+					break
 				sprite_frames.add_frame(animation_name, frame_texture)
 				frame_index += 1
 			sprite_frames.set_animation_loop(animation_name, true)
