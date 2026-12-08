@@ -1,0 +1,303 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://scripts/Main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://scenes/Player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://scenes/HUD.tscn" id="3_hud"]
+[ext_resource type="PackedScene" path="res://scenes/Barricade.tscn" id="4_barricade"]
+[ext_resource type="PackedScene" path="res://scenes/Pickup.tscn" id="5_pickup"]
+[ext_resource type="PackedScene" path="res://scenes/Vampire.tscn" id="6_vampire"]
+[ext_resource type="PackedScene" path="res://scenes/Door.tscn" id="7_door"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hwall_short"]
+size = Vector2(180, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vwall_short"]
+size = Vector2(24, 120)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vwall_full"]
+size = Vector2(24, 344)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_outer_h"]
+size = Vector2(2280, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_outer_v"]
+size = Vector2(40, 1680)
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_main")
+
+[node name="CanvasModulate" type="CanvasModulate" parent="."]
+
+[node name="WorldVisuals" type="Node2D" parent="."]
+
+[node name="Scenery" type="Node2D" parent="."]
+
+[node name="Ground" type="ColorRect" parent="WorldVisuals"]
+offset_left = -1100.0
+offset_top = -800.0
+offset_right = 1100.0
+offset_bottom = 800.0
+color = Color(0.14, 0.16, 0.14, 1)
+
+[node name="CimarronStreet" type="ColorRect" parent="WorldVisuals"]
+offset_left = -1100.0
+offset_top = 240.0
+offset_right = 1100.0
+offset_bottom = 380.0
+color = Color(0.19, 0.2, 0.23, 1)
+
+[node name="StreetLabel" type="Label" parent="WorldVisuals"]
+offset_left = -110.0
+offset_top = 298.0
+offset_right = 110.0
+offset_bottom = 324.0
+theme_override_colors/font_color = Color(0.65, 0.65, 0.65, 0.5)
+text = "RUA CIMARRON"
+horizontal_alignment = 1
+
+[node name="NevilleHouseFloor" type="ColorRect" parent="WorldVisuals"]
+offset_left = -220.0
+offset_top = -160.0
+offset_right = 220.0
+offset_bottom = 160.0
+color = Color(0.28, 0.2, 0.14, 1)
+
+[node name="HouseLabel" type="Label" parent="WorldVisuals"]
+offset_left = -120.0
+offset_top = -138.0
+offset_right = 120.0
+offset_bottom = -114.0
+theme_override_colors/font_color = Color(0.9, 0.82, 0.7, 0.45)
+text = "CASA DE ROBERT NEVILLE"
+horizontal_alignment = 1
+
+[node name="ExitLabel" type="Label" parent="WorldVisuals"]
+offset_left = -125.0
+offset_top = 172.0
+offset_right = 125.0
+offset_bottom = 194.0
+theme_override_colors/font_color = Color(1, 0.82, 0.42, 1)
+theme_override_font_sizes/font_size = 15
+text = "SAÍDA  ↓"
+horizontal_alignment = 1
+
+[node name="Workbench" type="ColorRect" parent="WorldVisuals"]
+visible = false
+offset_left = 130.0
+offset_top = -90.0
+offset_right = 195.0
+offset_bottom = 20.0
+color = Color(0.42, 0.28, 0.17, 1)
+
+[node name="NeighborWest" type="ColorRect" parent="WorldVisuals"]
+offset_left = -680.0
+offset_top = -220.0
+offset_right = -440.0
+offset_bottom = -20.0
+color = Color(0.21, 0.19, 0.22, 1)
+
+[node name="NeighborEast" type="ColorRect" parent="WorldVisuals"]
+offset_left = 440.0
+offset_top = -220.0
+offset_right = 680.0
+offset_bottom = -20.0
+color = Color(0.21, 0.19, 0.22, 1)
+
+[node name="NeighborSouthWest" type="ColorRect" parent="WorldVisuals"]
+offset_left = -580.0
+offset_top = 420.0
+offset_right = -340.0
+offset_bottom = 600.0
+color = Color(0.21, 0.19, 0.22, 1)
+
+[node name="NeighborSouthEast" type="ColorRect" parent="WorldVisuals"]
+offset_left = 340.0
+offset_top = 420.0
+offset_right = 580.0
+offset_bottom = 600.0
+color = Color(0.21, 0.19, 0.22, 1)
+
+[node name="HouseWalls" type="Node2D" parent="."]
+
+[node name="NorthWallLeft" type="StaticBody2D" parent="HouseWalls"]
+position = Vector2(-130, -160)
+
+[node name="Visual" type="ColorRect" parent="HouseWalls/NorthWallLeft"]
+offset_left = -90.0
+offset_top = -12.0
+offset_right = 90.0
+offset_bottom = 12.0
+color = Color(0.42, 0.42, 0.46, 1)
+
+[node name="Collision" type="CollisionShape2D" parent="HouseWalls/NorthWallLeft"]
+shape = SubResource("RectangleShape2D_hwall_short")
+
+[node name="NorthWallRight" type="StaticBody2D" parent="HouseWalls"]
+position = Vector2(130, -160)
+
+[node name="Visual" type="ColorRect" parent="HouseWalls/NorthWallRight"]
+offset_left = -90.0
+offset_top = -12.0
+offset_right = 90.0
+offset_bottom = 12.0
+color = Color(0.42, 0.42, 0.46, 1)
+
+[node name="Collision" type="CollisionShape2D" parent="HouseWalls/NorthWallRight"]
+shape = SubResource("RectangleShape2D_hwall_short")
+
+[node name="SouthWallLeft" type="StaticBody2D" parent="HouseWalls"]
+position = Vector2(-130, 160)
+
+[node name="Visual" type="ColorRect" parent="HouseWalls/SouthWallLeft"]
+offset_left = -90.0
+offset_top = -12.0
+offset_right = 90.0
+offset_bottom = 12.0
+color = Color(0.42, 0.42, 0.46, 1)
+
+[node name="Collision" type="CollisionShape2D" parent="HouseWalls/SouthWallLeft"]
+shape = SubResource("RectangleShape2D_hwall_short")
+
+[node name="SouthWallRight" type="StaticBody2D" parent="HouseWalls"]
+position = Vector2(130, 160)
+
+[node name="Visual" type="ColorRect" parent="HouseWalls/SouthWallRight"]
+offset_left = -90.0
+offset_top = -12.0
+offset_right = 90.0
+offset_bottom = 12.0
+color = Color(0.42, 0.42, 0.46, 1)
+
+[node name="Collision" type="CollisionShape2D" parent="HouseWalls/SouthWallRight"]
+shape = SubResource("RectangleShape2D_hwall_short")
+
+[node name="FrontDoor" parent="HouseWalls" instance=ExtResource("7_door")]
+position = Vector2(0, 160)
+
+[node name="WestWallTop" type="StaticBody2D" parent="HouseWalls"]
+position = Vector2(-220, -100)
+
+[node name="Visual" type="ColorRect" parent="HouseWalls/WestWallTop"]
+offset_left = -12.0
+offset_top = -60.0
+offset_right = 12.0
+offset_bottom = 60.0
+color = Color(0.42, 0.42, 0.46, 1)
+
+[node name="Collision" type="CollisionShape2D" parent="HouseWalls/WestWallTop"]
+shape = SubResource("RectangleShape2D_vwall_short")
+
+[node name="WestWallBottom" type="StaticBody2D" parent="HouseWalls"]
+position = Vector2(-220, 100)
+
+[node name="Visual" type="ColorRect" parent="HouseWalls/WestWallBottom"]
+offset_left = -12.0
+offset_top = -60.0
+offset_right = 12.0
+offset_bottom = 60.0
+color = Color(0.42, 0.42, 0.46, 1)
+
+[node name="Collision" type="CollisionShape2D" parent="HouseWalls/WestWallBottom"]
+shape = SubResource("RectangleShape2D_vwall_short")
+
+[node name="EastWallFull" type="StaticBody2D" parent="HouseWalls"]
+position = Vector2(220, 0)
+
+[node name="Visual" type="ColorRect" parent="HouseWalls/EastWallFull"]
+offset_left = -12.0
+offset_top = -172.0
+offset_right = 12.0
+offset_bottom = 172.0
+color = Color(0.42, 0.42, 0.46, 1)
+
+[node name="Collision" type="CollisionShape2D" parent="HouseWalls/EastWallFull"]
+shape = SubResource("RectangleShape2D_vwall_full")
+
+[node name="OuterNorth" type="StaticBody2D" parent="HouseWalls"]
+position = Vector2(0, -800)
+
+[node name="Collision" type="CollisionShape2D" parent="HouseWalls/OuterNorth"]
+shape = SubResource("RectangleShape2D_outer_h")
+
+[node name="OuterSouth" type="StaticBody2D" parent="HouseWalls"]
+position = Vector2(0, 800)
+
+[node name="Collision" type="CollisionShape2D" parent="HouseWalls/OuterSouth"]
+shape = SubResource("RectangleShape2D_outer_h")
+
+[node name="OuterWest" type="StaticBody2D" parent="HouseWalls"]
+position = Vector2(-1100, 0)
+
+[node name="Collision" type="CollisionShape2D" parent="HouseWalls/OuterWest"]
+shape = SubResource("RectangleShape2D_outer_v")
+
+[node name="OuterEast" type="StaticBody2D" parent="HouseWalls"]
+position = Vector2(1100, 0)
+
+[node name="Collision" type="CollisionShape2D" parent="HouseWalls/OuterEast"]
+shape = SubResource("RectangleShape2D_outer_v")
+
+[node name="Barricades" type="Node2D" parent="."]
+
+[node name="FrontDoorBarricade" parent="Barricades" instance=ExtResource("4_barricade")]
+position = Vector2(0, 132)
+
+[node name="NorthWindowBarricade" parent="Barricades" instance=ExtResource("4_barricade")]
+position = Vector2(0, -160)
+
+[node name="WestWindowBarricade" parent="Barricades" instance=ExtResource("4_barricade")]
+position = Vector2(-220, 0)
+rotation = 1.5708
+
+[node name="Pickups" type="Node2D" parent="."]
+
+[node name="Wood1" parent="Pickups" instance=ExtResource("5_pickup")]
+position = Vector2(-560, -120)
+item_type = "wood"
+amount = 2
+
+[node name="Garlic1" parent="Pickups" instance=ExtResource("5_pickup")]
+position = Vector2(-510, -70)
+item_type = "garlic"
+amount = 2
+
+[node name="Stake1" parent="Pickups" instance=ExtResource("5_pickup")]
+position = Vector2(560, -120)
+item_type = "stake"
+amount = 2
+
+[node name="Wood2" parent="Pickups" instance=ExtResource("5_pickup")]
+position = Vector2(510, -70)
+item_type = "wood"
+amount = 2
+
+[node name="Garlic2" parent="Pickups" instance=ExtResource("5_pickup")]
+position = Vector2(-460, 500)
+item_type = "garlic"
+amount = 2
+
+[node name="Stake2" parent="Pickups" instance=ExtResource("5_pickup")]
+position = Vector2(460, 500)
+item_type = "stake"
+amount = 2
+
+[node name="Medkit1" parent="Pickups" instance=ExtResource("5_pickup")]
+position = Vector2(-520, 540)
+item_type = "medkit"
+amount = 1
+
+[node name="Enemies" type="Node2D" parent="."]
+
+[node name="Vampire1" parent="Enemies" instance=ExtResource("6_vampire")]
+position = Vector2(780, -480)
+
+[node name="Vampire2" parent="Enemies" instance=ExtResource("6_vampire")]
+position = Vector2(-780, 620)
+
+[node name="Vampire3" parent="Enemies" instance=ExtResource("6_vampire")]
+position = Vector2(780, 620)
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+position = Vector2(0, 0)
+
+[node name="HUD" parent="." instance=ExtResource("3_hud")]

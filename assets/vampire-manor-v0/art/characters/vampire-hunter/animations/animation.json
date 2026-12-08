@@ -1,0 +1,2650 @@
+{
+  "name": "Vampire Hunter — Idle & Walk",
+  "version": "0.1.0",
+  "character_id": "085510fc-f458-4bf2-badd-3f8e7620e1e4",
+  "design_model": "PixelLab Pro",
+  "directions": [
+    "south",
+    "east",
+    "north",
+    "west"
+  ],
+  "clips": {
+    "idle_south": {
+      "action": "idle",
+      "direction": "south",
+      "model": "PixelLab skeleton-guided V3",
+      "cell": [
+        80,
+        80
+      ],
+      "pivot": [
+        40,
+        70
+      ],
+      "loop": true,
+      "sheet": "idle.png",
+      "frames": [
+        {
+          "file": "idle/south/000.png",
+          "rect": [
+            0,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/hunter-idle-steady/south/frame_000.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "9e2a567d34478d489b7b3e75a99af618edd41e86fc05b10c29b0ac620beabf23",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "ab9cb9f2-667d-4a3a-8eec-0e03ee133a34",
+            "changed_visible_pixels": 7
+          }
+        },
+        {
+          "file": "idle/south/001.png",
+          "rect": [
+            80,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/hunter-idle-steady/south/frame_001.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "a2387f885be313fa1e52251dbf7eaf6d370176ec2188e1b27713661a8398ea8d",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "ab9cb9f2-667d-4a3a-8eec-0e03ee133a34",
+            "changed_visible_pixels": 0
+          }
+        },
+        {
+          "file": "idle/south/002.png",
+          "rect": [
+            160,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/hunter-idle-steady/south/frame_002.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "a63ebae86ac8bb196f46b3c435a6a9386e1cb5817b9cf643e2855ba54fd39987",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "ab9cb9f2-667d-4a3a-8eec-0e03ee133a34",
+            "changed_visible_pixels": 5
+          }
+        },
+        {
+          "file": "idle/south/003.png",
+          "rect": [
+            240,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/hunter-idle-steady/south/frame_003.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "d0b1d6766411a78aa4f99148c422b82508da77a52b4bbb3b0aeb133a7b24901f",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "ab9cb9f2-667d-4a3a-8eec-0e03ee133a34",
+            "changed_visible_pixels": 85
+          }
+        }
+      ],
+      "durations_ms": [
+        540,
+        540,
+        540,
+        540
+      ],
+      "cycle_ms": 2160
+    },
+    "idle_east": {
+      "action": "idle",
+      "direction": "east",
+      "model": "PixelLab skeleton-guided V3",
+      "cell": [
+        80,
+        80
+      ],
+      "pivot": [
+        40,
+        70
+      ],
+      "loop": true,
+      "sheet": "idle.png",
+      "frames": [
+        {
+          "file": "idle/east/000.png",
+          "rect": [
+            0,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/hunter-idle-steady/east/frame_000.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            -1,
+            7
+          ],
+          "source_sha256": "af005ffae0e1a2a539ea7ff166d6a1bcb53ae42fd7130e2b30028ef0436b202d",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "ab9cb9f2-667d-4a3a-8eec-0e03ee133a34",
+            "changed_visible_pixels": 0
+          }
+        },
+        {
+          "file": "idle/east/001.png",
+          "rect": [
+            80,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/hunter-idle-steady/east/frame_001.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            -1,
+            7
+          ],
+          "source_sha256": "eca6804e9aff1f852e439a4dcfd7b5d09b82f26c3eea1f0e20c6eca19b55795b",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "ab9cb9f2-667d-4a3a-8eec-0e03ee133a34",
+            "changed_visible_pixels": 199
+          }
+        },
+        {
+          "file": "idle/east/002.png",
+          "rect": [
+            160,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/hunter-idle-steady/east/frame_002.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            -1,
+            7
+          ],
+          "source_sha256": "110944b4cce393b471da35e63a377fbfc26261881be7c288f8c54def950f1311",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "ab9cb9f2-667d-4a3a-8eec-0e03ee133a34",
+            "changed_visible_pixels": 264
+          }
+        },
+        {
+          "file": "idle/east/003.png",
+          "rect": [
+            240,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/hunter-idle-steady/east/frame_003.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            -1,
+            7
+          ],
+          "source_sha256": "4ac5a7394c8e344bb0e506e2e3bae2ba88f1fc1516f36ea26229711c5e32c249",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "ab9cb9f2-667d-4a3a-8eec-0e03ee133a34",
+            "changed_visible_pixels": 306
+          }
+        }
+      ],
+      "durations_ms": [
+        540,
+        540,
+        540,
+        540
+      ],
+      "cycle_ms": 2160
+    },
+    "idle_north": {
+      "action": "idle",
+      "direction": "north",
+      "model": "PixelLab skeleton-guided V3",
+      "cell": [
+        80,
+        80
+      ],
+      "pivot": [
+        40,
+        70
+      ],
+      "loop": true,
+      "sheet": "idle.png",
+      "frames": [
+        {
+          "file": "idle/north/000.png",
+          "rect": [
+            0,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/hunter-idle-steady/north/frame_000.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            8
+          ],
+          "source_sha256": "102f88be20cc21e321d06431659c08b1e396ecbc669fd1cf11a9c04d6cc7c804",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "ab9cb9f2-667d-4a3a-8eec-0e03ee133a34",
+            "changed_visible_pixels": 235
+          }
+        },
+        {
+          "file": "idle/north/001.png",
+          "rect": [
+            80,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/hunter-idle-steady/north/frame_001.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            8
+          ],
+          "source_sha256": "28d9f33cc818fcc9d6b05475a6189314b35985fa5b5d5d1f22f615c60b5b531b",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "ab9cb9f2-667d-4a3a-8eec-0e03ee133a34",
+            "changed_visible_pixels": 11
+          }
+        },
+        {
+          "file": "idle/north/002.png",
+          "rect": [
+            160,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/hunter-idle-steady/north/frame_002.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            8
+          ],
+          "source_sha256": "387eb581e93551738bccce8eb66438afbaf7afdcb07a3502c1497f1883939a89",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "ab9cb9f2-667d-4a3a-8eec-0e03ee133a34",
+            "changed_visible_pixels": 12
+          }
+        },
+        {
+          "file": "idle/north/003.png",
+          "rect": [
+            240,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/hunter-idle-steady/north/frame_003.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            8
+          ],
+          "source_sha256": "5aee62d6735701bec707e320ac42b5ea31f1950f7667227a1af079e250b60996",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "ab9cb9f2-667d-4a3a-8eec-0e03ee133a34",
+            "changed_visible_pixels": 319
+          }
+        }
+      ],
+      "durations_ms": [
+        540,
+        540,
+        540,
+        540
+      ],
+      "cycle_ms": 2160
+    },
+    "idle_west": {
+      "action": "idle",
+      "direction": "west",
+      "model": "PixelLab skeleton-guided V3",
+      "cell": [
+        80,
+        80
+      ],
+      "pivot": [
+        40,
+        70
+      ],
+      "loop": true,
+      "sheet": "idle.png",
+      "frames": [
+        {
+          "file": "idle/west/000.png",
+          "rect": [
+            0,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/hunter-idle-steady/west/frame_000.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            2,
+            7
+          ],
+          "source_sha256": "2f2b361a6b083af2f726840567459f42b99b0de46bcc46ae3d4c9820eeb83248",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "ab9cb9f2-667d-4a3a-8eec-0e03ee133a34",
+            "changed_visible_pixels": 270
+          }
+        },
+        {
+          "file": "idle/west/001.png",
+          "rect": [
+            80,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/hunter-idle-steady/west/frame_001.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            2,
+            7
+          ],
+          "source_sha256": "37ea11661926f8fe37a30a48ad7f5d374c4276d14accb6b413da04ce34e277d6",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "ab9cb9f2-667d-4a3a-8eec-0e03ee133a34",
+            "changed_visible_pixels": 47
+          }
+        },
+        {
+          "file": "idle/west/002.png",
+          "rect": [
+            160,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/hunter-idle-steady/west/frame_002.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            2,
+            7
+          ],
+          "source_sha256": "f081c313762da64cbfb916cc66dbcad8cefad2df1e7c02c8f03c401b2b62475e",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "ab9cb9f2-667d-4a3a-8eec-0e03ee133a34",
+            "changed_visible_pixels": 37
+          }
+        },
+        {
+          "file": "idle/west/003.png",
+          "rect": [
+            240,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/hunter-idle-steady/west/frame_003.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            2,
+            7
+          ],
+          "source_sha256": "a9fb16499a72ded57b00a1a3d8bdc11553f00f2ac2558c85eded5a8d4efeefce",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "ab9cb9f2-667d-4a3a-8eec-0e03ee133a34",
+            "changed_visible_pixels": 193
+          }
+        }
+      ],
+      "durations_ms": [
+        540,
+        540,
+        540,
+        540
+      ],
+      "cycle_ms": 2160
+    },
+    "walk_south": {
+      "action": "walk",
+      "direction": "south",
+      "model": "PixelLab skeleton-guided V3",
+      "cell": [
+        80,
+        80
+      ],
+      "pivot": [
+        40,
+        70
+      ],
+      "loop": true,
+      "sheet": "walk.png",
+      "frames": [
+        {
+          "file": "walk/south/000.png",
+          "rect": [
+            0,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/south/frame_000.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            5
+          ],
+          "source_sha256": "f5974a8ccf34fb62769fca60f7d2c8282c3bcd95772f18b7e4abe8ea3b599366",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 846
+          }
+        },
+        {
+          "file": "walk/south/001.png",
+          "rect": [
+            80,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/south/frame_001.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            6
+          ],
+          "source_sha256": "7e0596d4c9d0d62aede2ca6e78ed8df1fea52bbb062ebb724fab933c121faaa2",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 12
+          }
+        },
+        {
+          "file": "walk/south/002.png",
+          "rect": [
+            160,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/south/frame_002.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            6
+          ],
+          "source_sha256": "1feeddc357207e42515aa23bb802a5337c4fd0bcdcd60a1c5a28b3c16cc75df7",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 7
+          }
+        },
+        {
+          "file": "walk/south/003.png",
+          "rect": [
+            240,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/south/frame_003.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "4c13b1778b8d502d9955785d3695fed0071e66454603da49bdb838103893ce23",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 0
+          }
+        },
+        {
+          "file": "walk/south/004.png",
+          "rect": [
+            320,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/south/frame_004.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "938da12153708d28c88f5085e2ada8c0ebcb3c53e0a00a88d6a8c1fb0f698cc6",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 9
+          }
+        },
+        {
+          "file": "walk/south/005.png",
+          "rect": [
+            400,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/south/frame_005.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            6
+          ],
+          "source_sha256": "1c06751c023fe180fc64ee03d403c30f3b94bd37b930aa9067f9ff3da9ba14a8",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 16
+          }
+        },
+        {
+          "file": "walk/south/006.png",
+          "rect": [
+            480,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/south/frame_006.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            6
+          ],
+          "source_sha256": "79b75cb29f15b1257db57c6fa06b1f50a2d70c57eba36902c774643d8d6ad5bb",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 141
+          }
+        },
+        {
+          "file": "walk/south/007.png",
+          "rect": [
+            560,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/south/frame_007.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "4d347ead93fea7425221b1beeb192a128765a4d640fa6c0e2016319a4816a089",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 55
+          }
+        }
+      ],
+      "durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "cycle_ms": 800
+    },
+    "walk_east": {
+      "action": "walk",
+      "direction": "east",
+      "model": "PixelLab skeleton-guided V3",
+      "cell": [
+        80,
+        80
+      ],
+      "pivot": [
+        40,
+        70
+      ],
+      "loop": true,
+      "sheet": "walk.png",
+      "frames": [
+        {
+          "file": "walk/east/000.png",
+          "rect": [
+            0,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/east/frame_000.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "9065b7e389976284a044f34d5508f204ace740f053ec77830e5d701bd29390f4",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 0
+          }
+        },
+        {
+          "file": "walk/east/001.png",
+          "rect": [
+            80,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/east/frame_001.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "44c56da400f94b4e819ceba2a352ba4883a798898676293ae7cf87252230a93f",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 19
+          }
+        },
+        {
+          "file": "walk/east/002.png",
+          "rect": [
+            160,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/east/frame_002.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "0968fedbd1f0cad121f5f6921ceb5bc7e18a7e28f5aa3adca8802fcb787a9b99",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 41
+          }
+        },
+        {
+          "file": "walk/east/003.png",
+          "rect": [
+            240,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/east/frame_003.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "ba2fa95523918ef7db5f01aeb2cffdc9ca1ef6ef0f8a752795138e87a0c682d3",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 40
+          }
+        },
+        {
+          "file": "walk/east/004.png",
+          "rect": [
+            320,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/east/frame_004.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "9fe56b4979850822c70647a5c9d70eb24f45b31ff79223deb43f8970dc45f47e",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 199
+          }
+        },
+        {
+          "file": "walk/east/005.png",
+          "rect": [
+            400,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/east/frame_005.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "95f9fffab69f5d04e87019c146d5054d5ad1bf63af450334f4ad3992aa20be35",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 205
+          }
+        },
+        {
+          "file": "walk/east/006.png",
+          "rect": [
+            480,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/east/frame_006.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "b3759d912cea8d980ed0701c47e9d327dfce86e950eefab4a9a90ccb48e033d7",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 125
+          }
+        },
+        {
+          "file": "walk/east/007.png",
+          "rect": [
+            560,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/east/frame_007.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "cd1c783f88e5770b9f76b7cf23ffbf3d571ff88eeee7803c2f3aeff84e1e0a50",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 140
+          }
+        }
+      ],
+      "durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "cycle_ms": 800
+    },
+    "walk_north": {
+      "action": "walk",
+      "direction": "north",
+      "model": "PixelLab skeleton-guided V3",
+      "cell": [
+        80,
+        80
+      ],
+      "pivot": [
+        40,
+        70
+      ],
+      "loop": true,
+      "sheet": "walk.png",
+      "frames": [
+        {
+          "file": "walk/north/000.png",
+          "rect": [
+            0,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/north/frame_000.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            8
+          ],
+          "source_sha256": "4abacce630397ec20e31f21da2c0ca3502ad2eed8ecd308ef7b6ad4032d1eee3",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 0
+          }
+        },
+        {
+          "file": "walk/north/001.png",
+          "rect": [
+            80,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/north/frame_001.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "441926b35227cc159b3dbd846ad9aa8e2d35372a03694f24ac2d273da3b0fdce",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 2
+          }
+        },
+        {
+          "file": "walk/north/002.png",
+          "rect": [
+            160,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/north/frame_002.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "b8036420ab7dbae7727ce34fc52dea9576ffa0c8417e19e5fa7867470f0fcc20",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 3
+          }
+        },
+        {
+          "file": "walk/north/003.png",
+          "rect": [
+            240,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/north/frame_003.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            8
+          ],
+          "source_sha256": "3c0220ab8d35bfaf789272b424802f4ca8b575c4992a0c54ad52963a9fa91de0",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 3
+          }
+        },
+        {
+          "file": "walk/north/004.png",
+          "rect": [
+            320,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/north/frame_004.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            8
+          ],
+          "source_sha256": "a4327f90c980b3eb107b49a309b8db031d2eb0c28f074e874e46051f716bf88d",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 3
+          }
+        },
+        {
+          "file": "walk/north/005.png",
+          "rect": [
+            400,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/north/frame_005.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "6532f9daaae71aaf2d832ef382430e989f2537837fac67b4a21601a2d41a9258",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 3
+          }
+        },
+        {
+          "file": "walk/north/006.png",
+          "rect": [
+            480,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/north/frame_006.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "78099bf022cd7ae480f191a28fd2f17b2ece33fd4c46309212bc7436598ecf3f",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 3
+          }
+        },
+        {
+          "file": "walk/north/007.png",
+          "rect": [
+            560,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/north/frame_007.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            8
+          ],
+          "source_sha256": "473f9ea5cb9afdf1e8223bc66510f05333a2cb5663629b6c0e016e8aa3f93611",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 3
+          }
+        }
+      ],
+      "durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "cycle_ms": 800
+    },
+    "walk_west": {
+      "action": "walk",
+      "direction": "west",
+      "model": "PixelLab skeleton-guided V3",
+      "cell": [
+        80,
+        80
+      ],
+      "pivot": [
+        40,
+        70
+      ],
+      "loop": true,
+      "sheet": "walk.png",
+      "frames": [
+        {
+          "file": "walk/west/000.png",
+          "rect": [
+            0,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/west/frame_000.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            1,
+            7
+          ],
+          "source_sha256": "22755db6b629905c9b0e78018146a199e2bce65bf29418066a4917d4ec2b5edb",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 0
+          }
+        },
+        {
+          "file": "walk/west/001.png",
+          "rect": [
+            80,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/west/frame_001.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            1,
+            7
+          ],
+          "source_sha256": "335668905488d8b6c92c3189abd2ceb9525a864c947c42c68d832892d7b61c69",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 12
+          }
+        },
+        {
+          "file": "walk/west/002.png",
+          "rect": [
+            160,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/west/frame_002.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            1,
+            7
+          ],
+          "source_sha256": "c7a5b14c024027e11f147d92aef196397ee1a92262687b3f5f4390947cb697f8",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 15
+          }
+        },
+        {
+          "file": "walk/west/003.png",
+          "rect": [
+            240,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/west/frame_003.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            1,
+            7
+          ],
+          "source_sha256": "6e3d25dcd189030f3d1315bd60a98fd435ffa3014f368005cce6f29b55ebe7f1",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 12
+          }
+        },
+        {
+          "file": "walk/west/004.png",
+          "rect": [
+            320,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/west/frame_004.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            1,
+            7
+          ],
+          "source_sha256": "4f6e284082ddb9d73bdcc16bc9f37f4849a2fc174110be04b16a6e2847029e8c",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 14
+          }
+        },
+        {
+          "file": "walk/west/005.png",
+          "rect": [
+            400,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/west/frame_005.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            1,
+            7
+          ],
+          "source_sha256": "1135d5adaa035f1c29fb34ac1fd84a9be82410233e6c5f38390ea59814ce8181",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 12
+          }
+        },
+        {
+          "file": "walk/west/006.png",
+          "rect": [
+            480,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/west/frame_006.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            1,
+            7
+          ],
+          "source_sha256": "8187579eee5cc37e498ce23abf6ffe2c50292cabdf9611898dc297ce7143b64f",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 13
+          }
+        },
+        {
+          "file": "walk/west/007.png",
+          "rect": [
+            560,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/hunter-walk/west/frame_007.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            1,
+            7
+          ],
+          "source_sha256": "67537184213d3dce779533f1f7462d7404b7079d48378629f44597c9c318a417",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+            "changed_visible_pixels": 13
+          }
+        }
+      ],
+      "durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "cycle_ms": 800
+    }
+  },
+  "frame_count": 48,
+  "cell": [
+    80,
+    80
+  ],
+  "pivot": [
+    40,
+    70
+  ],
+  "root_motion": false,
+  "transitions": {
+    "walk_entry_frame": {
+      "south": 0,
+      "east": 0,
+      "north": 3,
+      "west": 0
+    },
+    "settle_ms": 120
+  },
+  "method": "PixelLab Pro character; skeleton-guided V3 breathing idle and walk. Whole-pixel registration, then reviewed exact PixelLab pixelart_workbench edits. The fourth idle frame repeats the first rest pose.",
+  "cleanup": {
+    "idle": {
+      "result_id": "ab9cb9f2-667d-4a3a-8eec-0e03ee133a34",
+      "changed_frames": 14,
+      "changed_pixels": 1990,
+      "notes": "Hat and face details stabilized with original vertical motion. Idle boots stay planted, with the fourth frame repeating the first rest pose.",
+      "operations": [
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            0,
+            79,
+            79
+          ],
+          "at": [
+            240,
+            0
+          ],
+          "reason": "Close idle with the reviewed first pose; the fourth timed frame is a repeated rest pose."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            80,
+            18,
+            159,
+            44
+          ],
+          "at": [
+            0,
+            19
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            62,
+            79,
+            79
+          ],
+          "at": [
+            80,
+            62
+          ],
+          "reason": "Hold planted idle boots steady and remove the detached side-view boot pixels."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            80,
+            18,
+            159,
+            44
+          ],
+          "at": [
+            160,
+            18
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            62,
+            79,
+            79
+          ],
+          "at": [
+            160,
+            62
+          ],
+          "reason": "Hold planted idle boots steady and remove the detached side-view boot pixels."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            80,
+            18,
+            159,
+            44
+          ],
+          "at": [
+            240,
+            19
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            62,
+            79,
+            79
+          ],
+          "at": [
+            240,
+            62
+          ],
+          "reason": "Hold planted idle boots steady and remove the detached side-view boot pixels."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            80,
+            79,
+            159
+          ],
+          "at": [
+            240,
+            80
+          ],
+          "reason": "Close idle with the reviewed first pose; the fourth timed frame is a repeated rest pose."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            124
+          ],
+          "at": [
+            80,
+            98
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            142,
+            79,
+            159
+          ],
+          "at": [
+            80,
+            142
+          ],
+          "reason": "Hold planted idle boots steady and remove the detached side-view boot pixels."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            124
+          ],
+          "at": [
+            160,
+            98
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            142,
+            79,
+            159
+          ],
+          "at": [
+            160,
+            142
+          ],
+          "reason": "Hold planted idle boots steady and remove the detached side-view boot pixels."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            124
+          ],
+          "at": [
+            240,
+            98
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            142,
+            79,
+            159
+          ],
+          "at": [
+            240,
+            142
+          ],
+          "reason": "Hold planted idle boots steady and remove the detached side-view boot pixels."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            160,
+            79,
+            239
+          ],
+          "at": [
+            240,
+            160
+          ],
+          "reason": "Close idle with the reviewed first pose; the fourth timed frame is a repeated rest pose."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            240,
+            178,
+            319,
+            204
+          ],
+          "at": [
+            0,
+            177
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            240,
+            178,
+            319,
+            204
+          ],
+          "at": [
+            80,
+            178
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            222,
+            79,
+            239
+          ],
+          "at": [
+            80,
+            222
+          ],
+          "reason": "Hold planted idle boots steady and remove the detached side-view boot pixels."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            240,
+            178,
+            319,
+            204
+          ],
+          "at": [
+            160,
+            178
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            222,
+            79,
+            239
+          ],
+          "at": [
+            160,
+            222
+          ],
+          "reason": "Hold planted idle boots steady and remove the detached side-view boot pixels."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            240,
+            178,
+            319,
+            204
+          ],
+          "at": [
+            240,
+            177
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            222,
+            79,
+            239
+          ],
+          "at": [
+            240,
+            222
+          ],
+          "reason": "Hold planted idle boots steady and remove the detached side-view boot pixels."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            240,
+            79,
+            319
+          ],
+          "at": [
+            240,
+            240
+          ],
+          "reason": "Close idle with the reviewed first pose; the fourth timed frame is a repeated rest pose."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            240,
+            258,
+            319,
+            284
+          ],
+          "at": [
+            0,
+            258
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            240,
+            258,
+            319,
+            284
+          ],
+          "at": [
+            80,
+            258
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            302,
+            79,
+            319
+          ],
+          "at": [
+            80,
+            302
+          ],
+          "reason": "Hold planted idle boots steady and remove the detached side-view boot pixels."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            240,
+            258,
+            319,
+            284
+          ],
+          "at": [
+            160,
+            258
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            302,
+            79,
+            319
+          ],
+          "at": [
+            160,
+            302
+          ],
+          "reason": "Hold planted idle boots steady and remove the detached side-view boot pixels."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            240,
+            258,
+            319,
+            284
+          ],
+          "at": [
+            240,
+            258
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            302,
+            79,
+            319
+          ],
+          "at": [
+            240,
+            302
+          ],
+          "reason": "Hold planted idle boots steady and remove the detached side-view boot pixels."
+        }
+      ]
+    },
+    "walk": {
+      "result_id": "457a82e7-9385-472c-b1c1-b7a10c6d9fe1",
+      "changed_frames": 28,
+      "changed_pixels": 1966,
+      "notes": "Walking boot poses retained. South frame 1 loses eight teal background pixels and is translated down three pixels to align the actual boot sole; other walking pixels below row 45 are unchanged.",
+      "operations": [
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            0,
+            79,
+            66
+          ],
+          "at": [
+            0,
+            3
+          ],
+          "reason": "The first south-walk frame has eight teal background pixels below the left boot. Drop that fringe and register the actual boot sole on the common foot line."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            240,
+            18,
+            319,
+            44
+          ],
+          "at": [
+            0,
+            19
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            240,
+            18,
+            319,
+            44
+          ],
+          "at": [
+            80,
+            17
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            240,
+            18,
+            319,
+            44
+          ],
+          "at": [
+            160,
+            17
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            240,
+            18,
+            319,
+            44
+          ],
+          "at": [
+            320,
+            18
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            240,
+            18,
+            319,
+            44
+          ],
+          "at": [
+            400,
+            17
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            240,
+            18,
+            319,
+            44
+          ],
+          "at": [
+            480,
+            17
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            240,
+            18,
+            319,
+            44
+          ],
+          "at": [
+            560,
+            18
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            124
+          ],
+          "at": [
+            80,
+            98
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            124
+          ],
+          "at": [
+            160,
+            98
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            124
+          ],
+          "at": [
+            240,
+            98
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            124
+          ],
+          "at": [
+            320,
+            97
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            124
+          ],
+          "at": [
+            400,
+            97
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            124
+          ],
+          "at": [
+            480,
+            97
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            124
+          ],
+          "at": [
+            560,
+            97
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            178,
+            79,
+            204
+          ],
+          "at": [
+            80,
+            177
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            178,
+            79,
+            204
+          ],
+          "at": [
+            160,
+            177
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            178,
+            79,
+            204
+          ],
+          "at": [
+            240,
+            178
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            178,
+            79,
+            204
+          ],
+          "at": [
+            320,
+            178
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            178,
+            79,
+            204
+          ],
+          "at": [
+            400,
+            177
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            178,
+            79,
+            204
+          ],
+          "at": [
+            480,
+            177
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            178,
+            79,
+            204
+          ],
+          "at": [
+            560,
+            178
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            258,
+            79,
+            284
+          ],
+          "at": [
+            80,
+            258
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            258,
+            79,
+            284
+          ],
+          "at": [
+            160,
+            258
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            258,
+            79,
+            284
+          ],
+          "at": [
+            240,
+            258
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            258,
+            79,
+            284
+          ],
+          "at": [
+            320,
+            258
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            258,
+            79,
+            284
+          ],
+          "at": [
+            400,
+            258
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            258,
+            79,
+            284
+          ],
+          "at": [
+            480,
+            258
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            258,
+            79,
+            284
+          ],
+          "at": [
+            560,
+            258
+          ],
+          "reason": "Keep the tricorn, eyes and face consistent while retaining the generated vertical head motion."
+        }
+      ]
+    }
+  },
+  "review": {
+    "frames_reviewed": 48,
+    "rejected_candidate": "The first PixMiniMax idle was rejected because its north-facing loop turned toward the camera. These files use the replacement skeleton-guided V3 idle.",
+    "limitations": [
+      "Minor coat-width, braid and fold variation remains",
+      "Only four cardinal directions are animated",
+      "Room route has no collision or navigation",
+      "Live browser rendering has not been verified"
+    ]
+  }
+}

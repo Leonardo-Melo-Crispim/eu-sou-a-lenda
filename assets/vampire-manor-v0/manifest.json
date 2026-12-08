@@ -1,0 +1,1430 @@
+{
+  "name": "Vampire Manor",
+  "version": "0.7.0",
+  "native_tile_size": [
+    32,
+    32
+  ],
+  "prop_cell": [
+    64,
+    64
+  ],
+  "prop_pivot": [
+    32,
+    58
+  ],
+  "palette": {
+    "ink": "#171925",
+    "deep": "#252535",
+    "stone0": "#343646",
+    "stone1": "#484c5b",
+    "stone2": "#626b77",
+    "stone3": "#859099",
+    "mist": "#adbab8",
+    "ivory": "#dedcc5",
+    "bone": "#bdb89b",
+    "wood0": "#302331",
+    "wood1": "#51313d",
+    "wood2": "#754554",
+    "wood3": "#98616b",
+    "red0": "#411f35",
+    "red1": "#702b43",
+    "red2": "#9e3b50",
+    "red3": "#c65b62",
+    "gold0": "#614a3d",
+    "gold1": "#947147",
+    "gold2": "#c6a16a",
+    "gold3": "#edcf91",
+    "teal0": "#244644",
+    "teal1": "#3b7167",
+    "teal2": "#6a9c85",
+    "flame": "#f6e5ae",
+    "amber": "#e5a966",
+    "blue": "#56738d",
+    "moon": "#9fb3bf",
+    "floor0": "#342b37",
+    "floor1": "#3c303f",
+    "floor2": "#483645"
+  },
+  "props": [
+    {
+      "name": "coffin-closed",
+      "file": "art/props/coffin-closed.png",
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "coffin-open",
+      "file": "art/props/coffin-open.png",
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "throne",
+      "file": "art/props/throne.png",
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "velvet-sofa",
+      "file": "art/props/velvet-sofa.png",
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "dining-table",
+      "file": "art/props/dining-table.png",
+      "rect": [
+        256,
+        0,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "dining-chair",
+      "file": "art/props/dining-chair.png",
+      "rect": [
+        320,
+        0,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "candelabrum",
+      "file": "art/props/candelabrum.png",
+      "rect": [
+        384,
+        0,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "gothic-bookcase",
+      "file": "art/props/gothic-bookcase.png",
+      "rect": [
+        448,
+        0,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "writing-desk",
+      "file": "art/props/writing-desk.png",
+      "rect": [
+        0,
+        64,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "open-grimoire",
+      "file": "art/props/open-grimoire.png",
+      "rect": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "alchemy-bench",
+      "file": "art/props/alchemy-bench.png",
+      "rect": [
+        128,
+        64,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "blood-vial-rack",
+      "file": "art/props/blood-vial-rack.png",
+      "rect": [
+        192,
+        64,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "cauldron",
+      "file": "art/props/cauldron.png",
+      "rect": [
+        256,
+        64,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "ritual-circle",
+      "file": "art/props/ritual-circle.png",
+      "rect": [
+        320,
+        64,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "sarcophagus",
+      "file": "art/props/sarcophagus.png",
+      "rect": [
+        384,
+        64,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "tombstone",
+      "file": "art/props/tombstone.png",
+      "rect": [
+        448,
+        64,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "bone-pile",
+      "file": "art/props/bone-pile.png",
+      "rect": [
+        0,
+        128,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "iron-gate",
+      "file": "art/props/iron-gate.png",
+      "rect": [
+        64,
+        128,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "stone-column",
+      "file": "art/props/stone-column.png",
+      "rect": [
+        128,
+        128,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "stained-glass-window",
+      "file": "art/props/stained-glass-window.png",
+      "rect": [
+        192,
+        128,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "wall-sconce",
+      "file": "art/props/wall-sconce.png",
+      "rect": [
+        256,
+        128,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "ancestor-portrait",
+      "file": "art/props/ancestor-portrait.png",
+      "rect": [
+        320,
+        128,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "grandfather-clock",
+      "file": "art/props/grandfather-clock.png",
+      "rect": [
+        384,
+        128,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "velvet-rug",
+      "file": "art/props/velvet-rug.png",
+      "rect": [
+        448,
+        128,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "red-curtains",
+      "file": "art/props/red-curtains.png",
+      "rect": [
+        0,
+        192,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "treasure-chest",
+      "file": "art/props/treasure-chest.png",
+      "rect": [
+        64,
+        192,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "goblet-tray",
+      "file": "art/props/goblet-tray.png",
+      "rect": [
+        128,
+        192,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "bat-statue",
+      "file": "art/props/bat-statue.png",
+      "rect": [
+        192,
+        192,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "blood-fountain",
+      "file": "art/props/blood-fountain.png",
+      "rect": [
+        256,
+        192,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "potion-cabinet",
+      "file": "art/props/potion-cabinet.png",
+      "rect": [
+        320,
+        192,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "shovel-and-stakes",
+      "file": "art/props/shovel-and-stakes.png",
+      "rect": [
+        384,
+        192,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    },
+    {
+      "name": "wrought-iron-bed",
+      "file": "art/props/wrought-iron-bed.png",
+      "rect": [
+        448,
+        192,
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        58
+      ]
+    }
+  ],
+  "tiles": [
+    {
+      "name": "slate-floor",
+      "file": "art/tiles/slate-floor.png",
+      "rect": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "parquet-floor",
+      "file": "art/tiles/parquet-floor.png",
+      "rect": [
+        32,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "crypt-stone",
+      "file": "art/tiles/crypt-stone.png",
+      "rect": [
+        64,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "red-carpet",
+      "file": "art/tiles/red-carpet.png",
+      "rect": [
+        96,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "laboratory-tile",
+      "file": "art/tiles/laboratory-tile.png",
+      "rect": [
+        128,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "courtyard-paving",
+      "file": "art/tiles/courtyard-paving.png",
+      "rect": [
+        160,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "stone-wall",
+      "file": "art/tiles/stone-wall.png",
+      "rect": [
+        192,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "paneled-wall",
+      "file": "art/tiles/paneled-wall.png",
+      "rect": [
+        224,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "crypt-wall",
+      "file": "art/tiles/crypt-wall.png",
+      "rect": [
+        0,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "wall-left-cap",
+      "file": "art/tiles/wall-left-cap.png",
+      "rect": [
+        32,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "wall-right-cap",
+      "file": "art/tiles/wall-right-cap.png",
+      "rect": [
+        64,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "doorway-wall",
+      "file": "art/tiles/doorway-wall.png",
+      "rect": [
+        96,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "stone-baseboard",
+      "file": "art/tiles/stone-baseboard.png",
+      "rect": [
+        128,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "wood-baseboard",
+      "file": "art/tiles/wood-baseboard.png",
+      "rect": [
+        160,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "door-threshold",
+      "file": "art/tiles/door-threshold.png",
+      "rect": [
+        192,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "plain-shadow",
+      "file": "art/tiles/plain-shadow.png",
+      "rect": [
+        224,
+        32,
+        32,
+        32
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "slug": "grand-hall",
+      "name": "Grand Hall",
+      "floor": "parquet-floor",
+      "wall": "paneled-wall",
+      "placements": [
+        [
+          "red-curtains",
+          68,
+          58
+        ],
+        [
+          "stained-glass-window",
+          96,
+          58
+        ],
+        [
+          "red-curtains",
+          126,
+          58
+        ],
+        [
+          "throne",
+          224,
+          104
+        ],
+        [
+          "ancestor-portrait",
+          224,
+          54
+        ],
+        [
+          "stained-glass-window",
+          352,
+          58
+        ],
+        [
+          "wall-sconce",
+          174,
+          59
+        ],
+        [
+          "wall-sconce",
+          275,
+          59
+        ],
+        [
+          "gothic-bookcase",
+          397,
+          98
+        ],
+        [
+          "grandfather-clock",
+          45,
+          102
+        ],
+        [
+          "velvet-rug",
+          224,
+          171
+        ],
+        [
+          "dining-table",
+          330,
+          177
+        ],
+        [
+          "dining-chair",
+          330,
+          139
+        ],
+        [
+          "dining-chair",
+          330,
+          208
+        ],
+        [
+          "goblet-tray",
+          331,
+          163
+        ],
+        [
+          "candelabrum",
+          290,
+          172
+        ],
+        [
+          "velvet-sofa",
+          100,
+          212
+        ],
+        [
+          "writing-desk",
+          375,
+          247
+        ],
+        [
+          "bat-statue",
+          48,
+          247
+        ],
+        [
+          "stone-column",
+          410,
+          258
+        ]
+      ],
+      "cast": [
+        [
+          "vampire-count",
+          224,
+          135
+        ],
+        [
+          "vampire-countess",
+          190,
+          185
+        ],
+        [
+          "thrall-butler",
+          281,
+          220
+        ]
+      ]
+    },
+    {
+      "slug": "crypt",
+      "name": "Crypt",
+      "floor": "crypt-stone",
+      "wall": "crypt-wall",
+      "placements": [
+        [
+          "iron-gate",
+          224,
+          69
+        ],
+        [
+          "stone-column",
+          45,
+          87
+        ],
+        [
+          "stone-column",
+          402,
+          87
+        ],
+        [
+          "coffin-closed",
+          100,
+          128
+        ],
+        [
+          "coffin-open",
+          350,
+          128
+        ],
+        [
+          "sarcophagus",
+          100,
+          231
+        ],
+        [
+          "sarcophagus",
+          350,
+          231
+        ],
+        [
+          "tombstone",
+          44,
+          180
+        ],
+        [
+          "tombstone",
+          403,
+          180
+        ],
+        [
+          "candelabrum",
+          161,
+          113
+        ],
+        [
+          "candelabrum",
+          289,
+          113
+        ],
+        [
+          "ritual-circle",
+          224,
+          190
+        ],
+        [
+          "bone-pile",
+          300,
+          251
+        ],
+        [
+          "bone-pile",
+          145,
+          175
+        ],
+        [
+          "shovel-and-stakes",
+          53,
+          252
+        ],
+        [
+          "bat-statue",
+          224,
+          261
+        ]
+      ],
+      "cast": [
+        [
+          "gravekeeper",
+          122,
+          175
+        ],
+        [
+          "vampire-hunter",
+          256,
+          223
+        ],
+        [
+          "vampire-count",
+          225,
+          123
+        ]
+      ]
+    },
+    {
+      "slug": "blood-laboratory",
+      "name": "Blood Laboratory",
+      "floor": "laboratory-tile",
+      "wall": "stone-wall",
+      "placements": [
+        [
+          "potion-cabinet",
+          64,
+          88
+        ],
+        [
+          "potion-cabinet",
+          128,
+          88
+        ],
+        [
+          "stained-glass-window",
+          225,
+          60
+        ],
+        [
+          "gothic-bookcase",
+          389,
+          88
+        ],
+        [
+          "wall-sconce",
+          302,
+          62
+        ],
+        [
+          "alchemy-bench",
+          104,
+          163
+        ],
+        [
+          "blood-vial-rack",
+          109,
+          139
+        ],
+        [
+          "alchemy-bench",
+          342,
+          167
+        ],
+        [
+          "open-grimoire",
+          345,
+          142
+        ],
+        [
+          "cauldron",
+          224,
+          168
+        ],
+        [
+          "blood-fountain",
+          225,
+          251
+        ],
+        [
+          "writing-desk",
+          91,
+          256
+        ],
+        [
+          "treasure-chest",
+          388,
+          258
+        ],
+        [
+          "velvet-rug",
+          333,
+          237
+        ],
+        [
+          "candelabrum",
+          167,
+          214
+        ],
+        [
+          "wrought-iron-bed",
+          407,
+          187
+        ]
+      ],
+      "cast": [
+        [
+          "blood-alchemist",
+          154,
+          173
+        ],
+        [
+          "thrall-butler",
+          295,
+          210
+        ],
+        [
+          "vampire-countess",
+          365,
+          235
+        ]
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "slug": "vampire-count",
+      "name": "Vampire Count",
+      "pixellab_character_id": "269eb21d-17af-4f46-91ed-f27346d44430",
+      "model": "PixelLab Pro",
+      "standing_directions": 8,
+      "atlas": "art/characters/vampire-count/turnaround.png",
+      "metadata": "art/characters/vampire-count/turnaround.json",
+      "visible_heights": {
+        "south": 46,
+        "south-east": 45,
+        "east": 45,
+        "north-east": 44,
+        "north": 44,
+        "north-west": 44,
+        "west": 45,
+        "south-west": 45
+      },
+      "animation_metadata": "art/characters/vampire-count/animations/animation.json",
+      "animation_clips": 8
+    },
+    {
+      "slug": "vampire-countess",
+      "name": "Vampire Countess",
+      "pixellab_character_id": "18ee046c-f337-46e6-89a6-ec5355057a8f",
+      "model": "PixelLab Pro",
+      "standing_directions": 8,
+      "atlas": "art/characters/vampire-countess/turnaround.png",
+      "metadata": "art/characters/vampire-countess/turnaround.json",
+      "visible_heights": {
+        "south": 46,
+        "south-east": 46,
+        "east": 45,
+        "north-east": 44,
+        "north": 44,
+        "north-west": 44,
+        "west": 45,
+        "south-west": 46
+      },
+      "animation_metadata": "art/characters/vampire-countess/animations/animation.json",
+      "animation_clips": 8
+    },
+    {
+      "slug": "vampire-hunter",
+      "name": "Vampire Hunter",
+      "pixellab_character_id": "085510fc-f458-4bf2-badd-3f8e7620e1e4",
+      "model": "PixelLab Pro",
+      "standing_directions": 8,
+      "atlas": "art/characters/vampire-hunter/turnaround.png",
+      "metadata": "art/characters/vampire-hunter/turnaround.json",
+      "visible_heights": {
+        "south": 45,
+        "south-east": 46,
+        "east": 46,
+        "north-east": 45,
+        "north": 45,
+        "north-west": 45,
+        "west": 46,
+        "south-west": 46
+      },
+      "animation_metadata": "art/characters/vampire-hunter/animations/animation.json",
+      "animation_clips": 8
+    },
+    {
+      "slug": "thrall-butler",
+      "name": "Thrall Butler",
+      "pixellab_character_id": "b6e6a6a5-f998-4756-8484-41d8fe515e0f",
+      "model": "PixelLab Pro",
+      "standing_directions": 8,
+      "atlas": "art/characters/thrall-butler/turnaround.png",
+      "metadata": "art/characters/thrall-butler/turnaround.json",
+      "visible_heights": {
+        "south": 46,
+        "south-east": 45,
+        "east": 45,
+        "north-east": 44,
+        "north": 44,
+        "north-west": 44,
+        "west": 45,
+        "south-west": 45
+      },
+      "animation_metadata": "art/characters/thrall-butler/animations/animation.json",
+      "animation_clips": 8
+    },
+    {
+      "slug": "blood-alchemist",
+      "name": "Blood Alchemist",
+      "pixellab_character_id": "a1e374b7-5272-45ed-8c8e-e937eb80f1d9",
+      "model": "PixelLab Pro",
+      "standing_directions": 8,
+      "atlas": "art/characters/blood-alchemist/turnaround.png",
+      "metadata": "art/characters/blood-alchemist/turnaround.json",
+      "visible_heights": {
+        "south": 45,
+        "south-east": 45,
+        "east": 45,
+        "north-east": 44,
+        "north": 44,
+        "north-west": 44,
+        "west": 45,
+        "south-west": 45
+      },
+      "animation_metadata": "art/characters/blood-alchemist/animations/animation.json",
+      "animation_clips": 8
+    },
+    {
+      "slug": "gravekeeper",
+      "name": "Gravekeeper",
+      "pixellab_character_id": "72123bb8-0203-49a7-9b15-d59f3a26bb83",
+      "model": "PixelLab Pro",
+      "standing_directions": 8,
+      "atlas": "art/characters/gravekeeper/turnaround.png",
+      "metadata": "art/characters/gravekeeper/turnaround.json",
+      "visible_heights": {
+        "south": 46,
+        "south-east": 46,
+        "east": 46,
+        "north-east": 44,
+        "north": 44,
+        "north-west": 44,
+        "west": 46,
+        "south-west": 46
+      },
+      "animation_metadata": "art/characters/gravekeeper/animations/animation.json",
+      "animation_clips": 8
+    }
+  ],
+  "animations": [
+    {
+      "character": "vampire-count",
+      "name": "idle_south",
+      "frames": 9,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "vampire-count",
+      "name": "idle_east",
+      "frames": 9,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "vampire-count",
+      "name": "idle_north",
+      "frames": 9,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "vampire-count",
+      "name": "idle_west",
+      "frames": 9,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "vampire-count",
+      "name": "walk_south",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "vampire-count",
+      "name": "walk_east",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "vampire-count",
+      "name": "walk_north",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "vampire-count",
+      "name": "walk_west",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "vampire-countess",
+      "name": "idle_south",
+      "frames": 9,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "vampire-countess",
+      "name": "idle_east",
+      "frames": 9,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "vampire-countess",
+      "name": "idle_north",
+      "frames": 9,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "vampire-countess",
+      "name": "idle_west",
+      "frames": 9,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "vampire-countess",
+      "name": "walk_south",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "vampire-countess",
+      "name": "walk_east",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "vampire-countess",
+      "name": "walk_north",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "vampire-countess",
+      "name": "walk_west",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "vampire-hunter",
+      "name": "idle_south",
+      "frames": 4,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "vampire-hunter",
+      "name": "idle_east",
+      "frames": 4,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "vampire-hunter",
+      "name": "idle_north",
+      "frames": 4,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "vampire-hunter",
+      "name": "idle_west",
+      "frames": 4,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "vampire-hunter",
+      "name": "walk_south",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "vampire-hunter",
+      "name": "walk_east",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "vampire-hunter",
+      "name": "walk_north",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "vampire-hunter",
+      "name": "walk_west",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "thrall-butler",
+      "name": "idle_south",
+      "frames": 4,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "thrall-butler",
+      "name": "idle_east",
+      "frames": 4,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "thrall-butler",
+      "name": "idle_north",
+      "frames": 4,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "thrall-butler",
+      "name": "idle_west",
+      "frames": 4,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "thrall-butler",
+      "name": "walk_south",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "thrall-butler",
+      "name": "walk_east",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "thrall-butler",
+      "name": "walk_north",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "thrall-butler",
+      "name": "walk_west",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "blood-alchemist",
+      "name": "idle_south",
+      "frames": 4,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "blood-alchemist",
+      "name": "idle_east",
+      "frames": 4,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "blood-alchemist",
+      "name": "idle_north",
+      "frames": 4,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "blood-alchemist",
+      "name": "idle_west",
+      "frames": 4,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "blood-alchemist",
+      "name": "walk_south",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "blood-alchemist",
+      "name": "walk_east",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "blood-alchemist",
+      "name": "walk_north",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "blood-alchemist",
+      "name": "walk_west",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "gravekeeper",
+      "name": "idle_south",
+      "frames": 4,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "gravekeeper",
+      "name": "idle_east",
+      "frames": 4,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "gravekeeper",
+      "name": "idle_north",
+      "frames": 4,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "gravekeeper",
+      "name": "idle_west",
+      "frames": 4,
+      "cycle_ms": 2160
+    },
+    {
+      "character": "gravekeeper",
+      "name": "walk_south",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "gravekeeper",
+      "name": "walk_east",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "gravekeeper",
+      "name": "walk_north",
+      "frames": 8,
+      "cycle_ms": 800
+    },
+    {
+      "character": "gravekeeper",
+      "name": "walk_west",
+      "frames": 8,
+      "cycle_ms": 800
+    }
+  ],
+  "methods": {
+    "environment": "Original pixel clusters drawn with local scripts; layered editable Aseprite documents",
+    "characters": "PixelLab Pro; original rotation PNG bytes retained"
+  },
+  "summary_counts": {
+    "characters": 6,
+    "standing_views": 48,
+    "animated_characters": 6,
+    "animation_clips": 48,
+    "animation_frames": 328,
+    "props": 32,
+    "tiles": 16,
+    "rooms": 3
+  }
+}

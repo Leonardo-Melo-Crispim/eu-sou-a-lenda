@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/Vampire.gd" id="1_vampire"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vampire"]
+radius = 14.0
+
+[node name="Vampire" type="CharacterBody2D" groups=["vampire"]]
+script = ExtResource("1_vampire")
+
+[node name="BodyVisual" type="Polygon2D" parent="."]
+visible = false
+color = Color(0.82, 0.16, 0.22, 1)
+polygon = PackedVector2Array(-14, -14, 16, 0, -14, 14, -8, 0)
+
+[node name="CharacterSprite" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -30)
+scale = Vector2(1.35, 1.35)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_vampire")

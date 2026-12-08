@@ -1,0 +1,250 @@
+{
+  "name": "Thrall Butler",
+  "pixel_lab_id": "b6e6a6a5-f998-4756-8484-41d8fe515e0f",
+  "model": "PixelLab Pro",
+  "cell": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    56
+  ],
+  "directions": [
+    "south",
+    "south-east",
+    "east",
+    "north-east",
+    "north",
+    "north-west",
+    "west",
+    "south-west"
+  ],
+  "frames": {
+    "south": {
+      "file": "south.png",
+      "canvas": [
+        48,
+        48
+      ],
+      "visible_bounds": [
+        11,
+        1,
+        37,
+        47
+      ],
+      "pivot": [
+        24,
+        47
+      ],
+      "atlas_rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "atlas_pivot": [
+        32,
+        56
+      ],
+      "sha256": "2da4f6796e3d35209a55d84f7f973edba1cd95965c271176ab5a3f6d4229a592"
+    },
+    "south-east": {
+      "file": "south-east.png",
+      "canvas": [
+        48,
+        48
+      ],
+      "visible_bounds": [
+        12,
+        2,
+        36,
+        47
+      ],
+      "pivot": [
+        24,
+        47
+      ],
+      "atlas_rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "atlas_pivot": [
+        32,
+        56
+      ],
+      "sha256": "a41c4c0fd1fa20e89d4a83ff172eaf2b648e0a6cabc45204946d0f7d7e7777f6"
+    },
+    "east": {
+      "file": "east.png",
+      "canvas": [
+        48,
+        48
+      ],
+      "visible_bounds": [
+        15,
+        2,
+        34,
+        47
+      ],
+      "pivot": [
+        24,
+        47
+      ],
+      "atlas_rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "atlas_pivot": [
+        32,
+        56
+      ],
+      "sha256": "c51ef2bec367cf58db4612a008ce46f49698f6fda63674ff44458c892a7e254a"
+    },
+    "north-east": {
+      "file": "north-east.png",
+      "canvas": [
+        48,
+        48
+      ],
+      "visible_bounds": [
+        11,
+        2,
+        37,
+        46
+      ],
+      "pivot": [
+        24,
+        46
+      ],
+      "atlas_rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "atlas_pivot": [
+        32,
+        56
+      ],
+      "sha256": "1d1e661ea673499cf71c45d2689c44bb893880bb6118332d08f8e6e3e2b0b46f"
+    },
+    "north": {
+      "file": "north.png",
+      "canvas": [
+        48,
+        48
+      ],
+      "visible_bounds": [
+        10,
+        2,
+        38,
+        46
+      ],
+      "pivot": [
+        24,
+        46
+      ],
+      "atlas_rect": [
+        256,
+        0,
+        64,
+        64
+      ],
+      "atlas_pivot": [
+        32,
+        56
+      ],
+      "sha256": "7f27191b2a49581fbdf041ed5d3c1c94810bf90a677843091b0980e5df992ebe"
+    },
+    "north-west": {
+      "file": "north-west.png",
+      "canvas": [
+        48,
+        48
+      ],
+      "visible_bounds": [
+        11,
+        2,
+        37,
+        46
+      ],
+      "pivot": [
+        24,
+        46
+      ],
+      "atlas_rect": [
+        320,
+        0,
+        64,
+        64
+      ],
+      "atlas_pivot": [
+        32,
+        56
+      ],
+      "sha256": "09bb433f44c285a51573801ca338df9c92b3c95d9c737f97d28ce27045302db1"
+    },
+    "west": {
+      "file": "west.png",
+      "canvas": [
+        48,
+        48
+      ],
+      "visible_bounds": [
+        15,
+        2,
+        33,
+        47
+      ],
+      "pivot": [
+        24,
+        47
+      ],
+      "atlas_rect": [
+        384,
+        0,
+        64,
+        64
+      ],
+      "atlas_pivot": [
+        32,
+        56
+      ],
+      "sha256": "a7712e3a6af25042002bebe5beec36d1287ccdbc1075f1d04898e5332b3eff3f"
+    },
+    "south-west": {
+      "file": "south-west.png",
+      "canvas": [
+        48,
+        48
+      ],
+      "visible_bounds": [
+        12,
+        2,
+        36,
+        47
+      ],
+      "pivot": [
+        24,
+        47
+      ],
+      "atlas_rect": [
+        448,
+        0,
+        64,
+        64
+      ],
+      "atlas_pivot": [
+        32,
+        56
+      ],
+      "sha256": "a088bdfb971229a40a6db1a749dbbaa840bee688f79c8c225b25eb06e6f3c280"
+    }
+  },
+  "animations": []
+}

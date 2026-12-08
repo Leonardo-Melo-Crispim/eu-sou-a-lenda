@@ -1,0 +1,58 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/Player.gd" id="1_player"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_body"]
+radius = 14.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_interact"]
+radius = 52.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_attack"]
+radius = 34.0
+
+[node name="Player" type="CharacterBody2D" groups=["player"]]
+script = ExtResource("1_player")
+
+[node name="FlashlightCone" type="Polygon2D" parent="."]
+visible = false
+color = Color(1, 0.82, 0.42, 0.34)
+polygon = PackedVector2Array(10, -8, 330, -110, 330, 110, 10, 8)
+
+[node name="FlashlightLight" type="PointLight2D" parent="."]
+position = Vector2(8, 0)
+color = Color(1, 0.82, 0.48, 1)
+energy = 2.8
+texture_scale = 2.1
+enabled = false
+
+[node name="BodyVisual" type="Polygon2D" parent="."]
+visible = false
+color = Color(0.24, 0.56, 0.82, 1)
+polygon = PackedVector2Array(-14, -14, 14, -10, 14, 10, -14, 14)
+
+[node name="CharacterSprite" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -30)
+scale = Vector2(1.35, 1.35)
+
+[node name="StakeVisual" type="Polygon2D" parent="."]
+color = Color(0.84, 0.67, 0.42, 1)
+polygon = PackedVector2Array(12, 4, 28, 7, 12, 10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_body")
+
+[node name="InteractArea" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractArea"]
+shape = SubResource("CircleShape2D_interact")
+
+[node name="AttackArea" type="Area2D" parent="."]
+position = Vector2(26, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea"]
+shape = SubResource("CircleShape2D_attack")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position_smoothing_enabled = true
+position_smoothing_speed = 7.0

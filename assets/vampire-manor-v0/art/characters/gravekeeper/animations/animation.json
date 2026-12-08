@@ -1,0 +1,3224 @@
+{
+  "name": "Gravekeeper — Idle & Walk",
+  "version": "0.1.0",
+  "character_id": "72123bb8-0203-49a7-9b15-d59f3a26bb83",
+  "design_model": "PixelLab Pro",
+  "directions": [
+    "south",
+    "east",
+    "north",
+    "west"
+  ],
+  "clips": {
+    "idle_south": {
+      "action": "idle",
+      "direction": "south",
+      "model": "PixelLab skeleton-guided V3",
+      "cell": [
+        80,
+        80
+      ],
+      "pivot": [
+        40,
+        70
+      ],
+      "loop": true,
+      "sheet": "idle.png",
+      "frames": [
+        {
+          "file": "idle/south/000.png",
+          "rect": [
+            0,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/gravekeeper-idle/south/frame_000.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "43d043add868200d4b6c06d519a174db029b982938c7c23f6123d48e4d45de06",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "8f130ece-e198-4c6a-93f6-2e6d2da35b92",
+            "changed_visible_pixels": 0
+          }
+        },
+        {
+          "file": "idle/south/001.png",
+          "rect": [
+            80,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/gravekeeper-idle/south/frame_001.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "f1489cf057f6ced0022508c9d29fb44c009e84d39877cb8324e76db3719b2103",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "8f130ece-e198-4c6a-93f6-2e6d2da35b92",
+            "changed_visible_pixels": 99
+          }
+        },
+        {
+          "file": "idle/south/002.png",
+          "rect": [
+            160,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/gravekeeper-idle/south/frame_002.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "d4d6a98fa1df4f6d380f8e2ac258435fb850d91ee349cd13536d522aba6d97da",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "8f130ece-e198-4c6a-93f6-2e6d2da35b92",
+            "changed_visible_pixels": 101
+          }
+        },
+        {
+          "file": "idle/south/003.png",
+          "rect": [
+            240,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/gravekeeper-idle/south/frame_003.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "b0bfcbd15a427969de572c4f4d2b17a04e11951a9609375010ce60a613415a01",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "8f130ece-e198-4c6a-93f6-2e6d2da35b92",
+            "changed_visible_pixels": 131
+          }
+        }
+      ],
+      "durations_ms": [
+        540,
+        540,
+        540,
+        540
+      ],
+      "cycle_ms": 2160
+    },
+    "idle_east": {
+      "action": "idle",
+      "direction": "east",
+      "model": "PixelLab skeleton-guided V3",
+      "cell": [
+        80,
+        80
+      ],
+      "pivot": [
+        40,
+        70
+      ],
+      "loop": true,
+      "sheet": "idle.png",
+      "frames": [
+        {
+          "file": "idle/east/000.png",
+          "rect": [
+            0,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/gravekeeper-idle/east/frame_000.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            -1,
+            7
+          ],
+          "source_sha256": "7d0a74da41b5e696df8dc7edd477bb0bb5507289cc64efc4497d686dde006232",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "8f130ece-e198-4c6a-93f6-2e6d2da35b92",
+            "changed_visible_pixels": 0
+          }
+        },
+        {
+          "file": "idle/east/001.png",
+          "rect": [
+            80,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/gravekeeper-idle/east/frame_001.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            -1,
+            7
+          ],
+          "source_sha256": "cd0c81ab114c782f1c706a9fb5c81fc3f419b347d2088fddcd827900d64c9065",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "8f130ece-e198-4c6a-93f6-2e6d2da35b92",
+            "changed_visible_pixels": 176
+          }
+        },
+        {
+          "file": "idle/east/002.png",
+          "rect": [
+            160,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/gravekeeper-idle/east/frame_002.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            -1,
+            7
+          ],
+          "source_sha256": "b5fb346956ad7266c1e89a0d58f7e16a830c7751c83a104f7dbcab15f29dd0ea",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "8f130ece-e198-4c6a-93f6-2e6d2da35b92",
+            "changed_visible_pixels": 183
+          }
+        },
+        {
+          "file": "idle/east/003.png",
+          "rect": [
+            240,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/gravekeeper-idle/east/frame_003.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            -1,
+            7
+          ],
+          "source_sha256": "b9458f1498583980fe8a662198af868e9b77d76b51dc718287a0fce402105a6b",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "8f130ece-e198-4c6a-93f6-2e6d2da35b92",
+            "changed_visible_pixels": 275
+          }
+        }
+      ],
+      "durations_ms": [
+        540,
+        540,
+        540,
+        540
+      ],
+      "cycle_ms": 2160
+    },
+    "idle_north": {
+      "action": "idle",
+      "direction": "north",
+      "model": "PixelLab skeleton-guided V3",
+      "cell": [
+        80,
+        80
+      ],
+      "pivot": [
+        40,
+        70
+      ],
+      "loop": true,
+      "sheet": "idle.png",
+      "frames": [
+        {
+          "file": "idle/north/000.png",
+          "rect": [
+            0,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/gravekeeper-idle/north/frame_000.png",
+          "source_canvas": [
+            64,
+            64
+          ],
+          "translation": [
+            8,
+            16
+          ],
+          "source_sha256": "8645bc6525809b137ca8e3758ef7c92165256bc78ed0c34daa4a977392075d2c",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "8f130ece-e198-4c6a-93f6-2e6d2da35b92",
+            "changed_visible_pixels": 0
+          }
+        },
+        {
+          "file": "idle/north/001.png",
+          "rect": [
+            80,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/gravekeeper-idle/north/frame_001.png",
+          "source_canvas": [
+            64,
+            64
+          ],
+          "translation": [
+            8,
+            16
+          ],
+          "source_sha256": "db3f0414f491162b39e373db156c0c1775fa02b7e29c7b5fb79078e9fdb96d9d",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "8f130ece-e198-4c6a-93f6-2e6d2da35b92",
+            "changed_visible_pixels": 0
+          }
+        },
+        {
+          "file": "idle/north/002.png",
+          "rect": [
+            160,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/gravekeeper-idle/north/frame_002.png",
+          "source_canvas": [
+            64,
+            64
+          ],
+          "translation": [
+            8,
+            16
+          ],
+          "source_sha256": "db3f0414f491162b39e373db156c0c1775fa02b7e29c7b5fb79078e9fdb96d9d",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "8f130ece-e198-4c6a-93f6-2e6d2da35b92",
+            "changed_visible_pixels": 0
+          }
+        },
+        {
+          "file": "idle/north/003.png",
+          "rect": [
+            240,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/gravekeeper-idle/north/frame_003.png",
+          "source_canvas": [
+            64,
+            64
+          ],
+          "translation": [
+            8,
+            16
+          ],
+          "source_sha256": "db3f0414f491162b39e373db156c0c1775fa02b7e29c7b5fb79078e9fdb96d9d",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "8f130ece-e198-4c6a-93f6-2e6d2da35b92",
+            "changed_visible_pixels": 21
+          }
+        }
+      ],
+      "durations_ms": [
+        540,
+        540,
+        540,
+        540
+      ],
+      "cycle_ms": 2160
+    },
+    "idle_west": {
+      "action": "idle",
+      "direction": "west",
+      "model": "PixelLab skeleton-guided V3",
+      "cell": [
+        80,
+        80
+      ],
+      "pivot": [
+        40,
+        70
+      ],
+      "loop": true,
+      "sheet": "idle.png",
+      "frames": [
+        {
+          "file": "idle/west/000.png",
+          "rect": [
+            0,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/gravekeeper-idle/west/frame_000.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            4,
+            7
+          ],
+          "source_sha256": "4b79c45ddc976df4896af60cacd7a4588782714105ae91ca496609ec46b7d84b",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "8f130ece-e198-4c6a-93f6-2e6d2da35b92",
+            "changed_visible_pixels": 184
+          }
+        },
+        {
+          "file": "idle/west/001.png",
+          "rect": [
+            80,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/gravekeeper-idle/west/frame_001.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            4,
+            7
+          ],
+          "source_sha256": "6ad15c6d62c509fbbebff111fbedb5aabdec395da9b8528a836d9fe21d95f305",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "8f130ece-e198-4c6a-93f6-2e6d2da35b92",
+            "changed_visible_pixels": 13
+          }
+        },
+        {
+          "file": "idle/west/002.png",
+          "rect": [
+            160,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/gravekeeper-idle/west/frame_002.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            4,
+            7
+          ],
+          "source_sha256": "f30acaeb2f0ca27e1ae7af28d543fe7b85fc09906869ff1bc600d17a9b43ea96",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "8f130ece-e198-4c6a-93f6-2e6d2da35b92",
+            "changed_visible_pixels": 166
+          }
+        },
+        {
+          "file": "idle/west/003.png",
+          "rect": [
+            240,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 540,
+          "source": "Idle/animations/gravekeeper-idle/west/frame_003.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            4,
+            7
+          ],
+          "source_sha256": "cfc4a3e2bb01246c78559257a6503387a6a02bce6629d6d389d5437620a2b454",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "8f130ece-e198-4c6a-93f6-2e6d2da35b92",
+            "changed_visible_pixels": 107
+          }
+        }
+      ],
+      "durations_ms": [
+        540,
+        540,
+        540,
+        540
+      ],
+      "cycle_ms": 2160
+    },
+    "walk_south": {
+      "action": "walk",
+      "direction": "south",
+      "model": "PixelLab skeleton-guided V3",
+      "cell": [
+        80,
+        80
+      ],
+      "pivot": [
+        40,
+        70
+      ],
+      "loop": true,
+      "sheet": "walk.png",
+      "frames": [
+        {
+          "file": "walk/south/000.png",
+          "rect": [
+            0,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/south/frame_000.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "b9c282df3ea1e05998fc95dd8c50a0e2bf90dcb00f37946687f699d866537030",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 17
+          }
+        },
+        {
+          "file": "walk/south/001.png",
+          "rect": [
+            80,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/south/frame_001.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            6
+          ],
+          "source_sha256": "926f396e9108d4cff6d1cf47ba3bf016cb7452ad7eb9cb53363aa5c3a6cfd677",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 12
+          }
+        },
+        {
+          "file": "walk/south/002.png",
+          "rect": [
+            160,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/south/frame_002.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            6
+          ],
+          "source_sha256": "0b8df7669e8ba30e821b1aedda2a18a3278ec3fe5805fe87f42be47c46a99e46",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 13
+          }
+        },
+        {
+          "file": "walk/south/003.png",
+          "rect": [
+            240,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/south/frame_003.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "d0df226477fa5c3dcaced9c355929755fd33a550eb1e379b31656f6006d0c8a1",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 5
+          }
+        },
+        {
+          "file": "walk/south/004.png",
+          "rect": [
+            320,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/south/frame_004.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "aa9de018fcd4a202c3171e85d4b26ff80beb360434389e82aed6fbcbfd6be0e6",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 0
+          }
+        },
+        {
+          "file": "walk/south/005.png",
+          "rect": [
+            400,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/south/frame_005.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            6
+          ],
+          "source_sha256": "b84b981f562f60240e17b4258e480b0bc9ec8e41e212d78ada14f4d596cb793d",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 148
+          }
+        },
+        {
+          "file": "walk/south/006.png",
+          "rect": [
+            480,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/south/frame_006.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            6
+          ],
+          "source_sha256": "9b2f9acb9378fc9da7c8e278146dac886818e01d82d86c9d5f7329ef9072e3ca",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 173
+          }
+        },
+        {
+          "file": "walk/south/007.png",
+          "rect": [
+            560,
+            0,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/south/frame_007.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "f784447d22dae53c6ec2fac07ba443224cba7a2716c5cf71999653749ef2eeb9",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 175
+          }
+        }
+      ],
+      "durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "cycle_ms": 800
+    },
+    "walk_east": {
+      "action": "walk",
+      "direction": "east",
+      "model": "PixelLab skeleton-guided V3",
+      "cell": [
+        80,
+        80
+      ],
+      "pivot": [
+        40,
+        70
+      ],
+      "loop": true,
+      "sheet": "walk.png",
+      "frames": [
+        {
+          "file": "walk/east/000.png",
+          "rect": [
+            0,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/east/frame_000.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "c515820c1ca27317b3ddbc8ef6d96cf88c8781d943c395a5097e6bdfedc02875",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 0
+          }
+        },
+        {
+          "file": "walk/east/001.png",
+          "rect": [
+            80,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/east/frame_001.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "5e00240ac989e4e402822df3d82a6489e5448ea67f4c0b632cd9efe1e61282e8",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 21
+          }
+        },
+        {
+          "file": "walk/east/002.png",
+          "rect": [
+            160,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/east/frame_002.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "c66765c3934b548e98725b17d2a93e793b1367fb519298ddb065693062c8d972",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 33
+          }
+        },
+        {
+          "file": "walk/east/003.png",
+          "rect": [
+            240,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/east/frame_003.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "add6695ae74d6c8d723d49cda31dc0ea11816985d08d96af412b24508dae3318",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 36
+          }
+        },
+        {
+          "file": "walk/east/004.png",
+          "rect": [
+            320,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/east/frame_004.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "54356e4e3433cfbb4576de5385ec94d49d336266263c8a8616bec59cd466a996",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 28
+          }
+        },
+        {
+          "file": "walk/east/005.png",
+          "rect": [
+            400,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/east/frame_005.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "162bcdda519ecba5f61f886db9f0f6fd1fc62d1b06dbbcf0f369fc58cdd2f960",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 29
+          }
+        },
+        {
+          "file": "walk/east/006.png",
+          "rect": [
+            480,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/east/frame_006.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "88e00de8b39130dc3bc56e876017821d134679d429a5977c6238d8e301238599",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 31
+          }
+        },
+        {
+          "file": "walk/east/007.png",
+          "rect": [
+            560,
+            80,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/east/frame_007.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            0,
+            7
+          ],
+          "source_sha256": "b43810259a53790290f4101aaf7c9e58b6b3963081a342ac49f4e4fef32b6584",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 30
+          }
+        }
+      ],
+      "durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "cycle_ms": 800
+    },
+    "walk_north": {
+      "action": "walk",
+      "direction": "north",
+      "model": "PixelLab skeleton-guided V3",
+      "cell": [
+        80,
+        80
+      ],
+      "pivot": [
+        40,
+        70
+      ],
+      "loop": true,
+      "sheet": "walk.png",
+      "frames": [
+        {
+          "file": "walk/north/000.png",
+          "rect": [
+            0,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/north/frame_000.png",
+          "source_canvas": [
+            64,
+            64
+          ],
+          "translation": [
+            8,
+            16
+          ],
+          "source_sha256": "cd57ee28a7895ce9a62325f7613471952dec7108b3f5eecf33f837c5eb64f195",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 3
+          }
+        },
+        {
+          "file": "walk/north/001.png",
+          "rect": [
+            80,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/north/frame_001.png",
+          "source_canvas": [
+            64,
+            64
+          ],
+          "translation": [
+            8,
+            16
+          ],
+          "source_sha256": "879491a94c9b2871ecf5c1ab1a135b255d8281f8def49f71075a306448e59cbb",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 3
+          }
+        },
+        {
+          "file": "walk/north/002.png",
+          "rect": [
+            160,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/north/frame_002.png",
+          "source_canvas": [
+            64,
+            64
+          ],
+          "translation": [
+            8,
+            15
+          ],
+          "source_sha256": "d0133a2c9a595892a15b18611fca9fe02a7e8510c36ae561e597dfd2aacafeec",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 4
+          }
+        },
+        {
+          "file": "walk/north/003.png",
+          "rect": [
+            240,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/north/frame_003.png",
+          "source_canvas": [
+            64,
+            64
+          ],
+          "translation": [
+            8,
+            16
+          ],
+          "source_sha256": "08007551f6111b285d0ca84bfe1496b80ac1800fc50f286ac7895c9cf0b21574",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 2
+          }
+        },
+        {
+          "file": "walk/north/004.png",
+          "rect": [
+            320,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/north/frame_004.png",
+          "source_canvas": [
+            64,
+            64
+          ],
+          "translation": [
+            8,
+            16
+          ],
+          "source_sha256": "03b02d62b649a47a956aeb600758a060ecc8ed4f767617904964ef16fe3bf594",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 0
+          }
+        },
+        {
+          "file": "walk/north/005.png",
+          "rect": [
+            400,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/north/frame_005.png",
+          "source_canvas": [
+            64,
+            64
+          ],
+          "translation": [
+            8,
+            16
+          ],
+          "source_sha256": "d612b6e1aa6976cb4f7593265a8fd7134ad2aeafe66c08c1e5c40d25d345945f",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 3
+          }
+        },
+        {
+          "file": "walk/north/006.png",
+          "rect": [
+            480,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/north/frame_006.png",
+          "source_canvas": [
+            64,
+            64
+          ],
+          "translation": [
+            8,
+            15
+          ],
+          "source_sha256": "e1d5dd4c25bb37b6fbd185d9f4a574c23d68108d8d49da543df1e2effafe1613",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 3
+          }
+        },
+        {
+          "file": "walk/north/007.png",
+          "rect": [
+            560,
+            160,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/north/frame_007.png",
+          "source_canvas": [
+            64,
+            64
+          ],
+          "translation": [
+            8,
+            16
+          ],
+          "source_sha256": "bf27b960c93856458c6659be0efd89be0c839d4b88add3f8fcb65086df09706d",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 14
+          }
+        }
+      ],
+      "durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "cycle_ms": 800
+    },
+    "walk_west": {
+      "action": "walk",
+      "direction": "west",
+      "model": "PixelLab skeleton-guided V3",
+      "cell": [
+        80,
+        80
+      ],
+      "pivot": [
+        40,
+        70
+      ],
+      "loop": true,
+      "sheet": "walk.png",
+      "frames": [
+        {
+          "file": "walk/west/000.png",
+          "rect": [
+            0,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/west/frame_000.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            2,
+            7
+          ],
+          "source_sha256": "fd5359df7729e9ed62e7109e520e93c2044c45475c2212a00a49c1e6c856bf2e",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 134
+          }
+        },
+        {
+          "file": "walk/west/001.png",
+          "rect": [
+            80,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/west/frame_001.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            2,
+            7
+          ],
+          "source_sha256": "5858a8bcd0e5416dd74b6a4540f1210263bba0e912dbb2908b7467948983e680",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 154
+          }
+        },
+        {
+          "file": "walk/west/002.png",
+          "rect": [
+            160,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/west/frame_002.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            2,
+            7
+          ],
+          "source_sha256": "7a8c1928ebfce4be91fa3be1d4a72fb1e1dcb99d55bd157259778734544e0190",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 20
+          }
+        },
+        {
+          "file": "walk/west/003.png",
+          "rect": [
+            240,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/west/frame_003.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            2,
+            7
+          ],
+          "source_sha256": "8f88e0e39324869e76c3c21cb027f773b57e2814403fb68acd80e2bd5dd0ddee",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 5
+          }
+        },
+        {
+          "file": "walk/west/004.png",
+          "rect": [
+            320,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/west/frame_004.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            2,
+            7
+          ],
+          "source_sha256": "3cf16e4125622c00f1ca4ff014c58c222ec086fa19a096407ac4e38b36f672fc",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 0
+          }
+        },
+        {
+          "file": "walk/west/005.png",
+          "rect": [
+            400,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/west/frame_005.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            2,
+            7
+          ],
+          "source_sha256": "482143c114bf7354c94117206417a51ab9e9a86ef7fe8196d2f20cd51ac9abec",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 18
+          }
+        },
+        {
+          "file": "walk/west/006.png",
+          "rect": [
+            480,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/west/frame_006.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            2,
+            7
+          ],
+          "source_sha256": "afdb9119f48a32f6146c82bc1d11e776f97f0431a0bb414906f231d91beb7963",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 4
+          }
+        },
+        {
+          "file": "walk/west/007.png",
+          "rect": [
+            560,
+            240,
+            80,
+            80
+          ],
+          "duration_ms": 100,
+          "source": "Idle/animations/gravekeeper-walk/west/frame_007.png",
+          "source_canvas": [
+            80,
+            80
+          ],
+          "translation": [
+            2,
+            7
+          ],
+          "source_sha256": "9edd99bcb8e2f30dbc8401d0b21b2cb9e9062c2babb0183bd194af6d5682b453",
+          "cleanup": {
+            "tool": "PixelLab pixelart_workbench",
+            "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+            "changed_visible_pixels": 10
+          }
+        }
+      ],
+      "durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "cycle_ms": 800
+    }
+  },
+  "frame_count": 48,
+  "cell": [
+    80,
+    80
+  ],
+  "pivot": [
+    40,
+    70
+  ],
+  "root_motion": false,
+  "transitions": {
+    "walk_entry_frame": {
+      "south": 4,
+      "east": 3,
+      "north": 4,
+      "west": 4
+    },
+    "settle_ms": 120
+  },
+  "method": "PixelLab Pro character design; skeleton-guided V3 breathing-idle and walking-8-frames. Original pixels aligned by integer translation, then targeted exact PixelLab pixelart_workbench cleanup. The fourth idle frame repeats the first rest pose.",
+  "cleanup": {
+    "idle": {
+      "result_id": "8f130ece-e198-4c6a-93f6-2e6d2da35b92",
+      "changed_frames": 11,
+      "changed_pixels": 1456,
+      "operations": [
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            0,
+            79,
+            79
+          ],
+          "at": [
+            240,
+            0
+          ],
+          "reason": "Repeat the reviewed first rest pose at the idle seam."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            18,
+            79,
+            40
+          ],
+          "at": [
+            80,
+            18
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            33,
+            41,
+            47,
+            44
+          ],
+          "at": [
+            113,
+            41
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            62,
+            79,
+            79
+          ],
+          "at": [
+            80,
+            62
+          ],
+          "reason": "Keep both idle boots planted while retaining upper-body breathing."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            18,
+            79,
+            40
+          ],
+          "at": [
+            160,
+            18
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            33,
+            41,
+            47,
+            44
+          ],
+          "at": [
+            193,
+            41
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            62,
+            79,
+            79
+          ],
+          "at": [
+            160,
+            62
+          ],
+          "reason": "Keep both idle boots planted while retaining upper-body breathing."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            18,
+            79,
+            40
+          ],
+          "at": [
+            240,
+            18
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            33,
+            41,
+            47,
+            44
+          ],
+          "at": [
+            273,
+            41
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            62,
+            79,
+            79
+          ],
+          "at": [
+            240,
+            62
+          ],
+          "reason": "Keep both idle boots planted while retaining upper-body breathing."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            80,
+            79,
+            159
+          ],
+          "at": [
+            240,
+            80
+          ],
+          "reason": "Repeat the reviewed first rest pose at the idle seam."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            121
+          ],
+          "at": [
+            80,
+            98
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            34,
+            122,
+            52,
+            124
+          ],
+          "at": [
+            114,
+            122
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            142,
+            79,
+            159
+          ],
+          "at": [
+            80,
+            142
+          ],
+          "reason": "Keep both idle boots planted while retaining upper-body breathing."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            121
+          ],
+          "at": [
+            160,
+            98
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            34,
+            122,
+            52,
+            124
+          ],
+          "at": [
+            194,
+            122
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            142,
+            79,
+            159
+          ],
+          "at": [
+            160,
+            142
+          ],
+          "reason": "Keep both idle boots planted while retaining upper-body breathing."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            121
+          ],
+          "at": [
+            240,
+            98
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            34,
+            122,
+            52,
+            124
+          ],
+          "at": [
+            274,
+            122
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            142,
+            79,
+            159
+          ],
+          "at": [
+            240,
+            142
+          ],
+          "reason": "Keep both idle boots planted while retaining upper-body breathing."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            160,
+            79,
+            239
+          ],
+          "at": [
+            240,
+            160
+          ],
+          "reason": "Repeat the reviewed first rest pose at the idle seam."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            178,
+            79,
+            202
+          ],
+          "at": [
+            80,
+            178
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            222,
+            79,
+            239
+          ],
+          "at": [
+            80,
+            222
+          ],
+          "reason": "Keep both idle boots planted while retaining upper-body breathing."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            178,
+            79,
+            202
+          ],
+          "at": [
+            160,
+            178
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            222,
+            79,
+            239
+          ],
+          "at": [
+            160,
+            222
+          ],
+          "reason": "Keep both idle boots planted while retaining upper-body breathing."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            178,
+            79,
+            202
+          ],
+          "at": [
+            240,
+            178
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            222,
+            79,
+            239
+          ],
+          "at": [
+            240,
+            222
+          ],
+          "reason": "Keep both idle boots planted while retaining upper-body breathing."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            240,
+            79,
+            319
+          ],
+          "at": [
+            240,
+            240
+          ],
+          "reason": "Repeat the reviewed first rest pose at the idle seam."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            240,
+            258,
+            319,
+            281
+          ],
+          "at": [
+            0,
+            258
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            268,
+            282,
+            287,
+            284
+          ],
+          "at": [
+            28,
+            282
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            240,
+            258,
+            319,
+            281
+          ],
+          "at": [
+            80,
+            258
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            268,
+            282,
+            287,
+            284
+          ],
+          "at": [
+            108,
+            282
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            302,
+            79,
+            319
+          ],
+          "at": [
+            80,
+            302
+          ],
+          "reason": "Keep both idle boots planted while retaining upper-body breathing."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            240,
+            258,
+            319,
+            281
+          ],
+          "at": [
+            160,
+            258
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            268,
+            282,
+            287,
+            284
+          ],
+          "at": [
+            188,
+            282
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            302,
+            79,
+            319
+          ],
+          "at": [
+            160,
+            302
+          ],
+          "reason": "Keep both idle boots planted while retaining upper-body breathing."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            240,
+            258,
+            319,
+            281
+          ],
+          "at": [
+            240,
+            258
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            268,
+            282,
+            287,
+            284
+          ],
+          "at": [
+            268,
+            282
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            302,
+            79,
+            319
+          ],
+          "at": [
+            240,
+            302
+          ],
+          "reason": "Keep both idle boots planted while retaining upper-body breathing."
+        }
+      ]
+    },
+    "walk": {
+      "result_id": "f290db9c-ee9e-41f5-95ef-345b2bd543d8",
+      "changed_frames": 28,
+      "changed_pixels": 1128,
+      "operations": [
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            18,
+            399,
+            40
+          ],
+          "at": [
+            0,
+            18
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            353,
+            41,
+            367,
+            44
+          ],
+          "at": [
+            33,
+            41
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            18,
+            399,
+            40
+          ],
+          "at": [
+            80,
+            17
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            353,
+            41,
+            367,
+            44
+          ],
+          "at": [
+            113,
+            40
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            18,
+            399,
+            40
+          ],
+          "at": [
+            160,
+            17
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            353,
+            41,
+            367,
+            44
+          ],
+          "at": [
+            193,
+            40
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            18,
+            399,
+            40
+          ],
+          "at": [
+            240,
+            18
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            353,
+            41,
+            367,
+            44
+          ],
+          "at": [
+            273,
+            41
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            18,
+            399,
+            40
+          ],
+          "at": [
+            400,
+            17
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            353,
+            41,
+            367,
+            44
+          ],
+          "at": [
+            433,
+            40
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            18,
+            399,
+            40
+          ],
+          "at": [
+            480,
+            17
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            353,
+            41,
+            367,
+            44
+          ],
+          "at": [
+            513,
+            40
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            18,
+            399,
+            40
+          ],
+          "at": [
+            560,
+            18
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            353,
+            41,
+            367,
+            44
+          ],
+          "at": [
+            593,
+            41
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            121
+          ],
+          "at": [
+            80,
+            98
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            34,
+            122,
+            52,
+            124
+          ],
+          "at": [
+            114,
+            122
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            121
+          ],
+          "at": [
+            160,
+            98
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            34,
+            122,
+            52,
+            124
+          ],
+          "at": [
+            194,
+            122
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            121
+          ],
+          "at": [
+            240,
+            98
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            34,
+            122,
+            52,
+            124
+          ],
+          "at": [
+            274,
+            122
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            121
+          ],
+          "at": [
+            320,
+            98
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            34,
+            122,
+            52,
+            124
+          ],
+          "at": [
+            354,
+            122
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            121
+          ],
+          "at": [
+            400,
+            98
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            34,
+            122,
+            52,
+            124
+          ],
+          "at": [
+            434,
+            122
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            121
+          ],
+          "at": [
+            480,
+            98
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            34,
+            122,
+            52,
+            124
+          ],
+          "at": [
+            514,
+            122
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            0,
+            98,
+            79,
+            121
+          ],
+          "at": [
+            560,
+            98
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            34,
+            122,
+            52,
+            124
+          ],
+          "at": [
+            594,
+            122
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            178,
+            399,
+            202
+          ],
+          "at": [
+            0,
+            178
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            178,
+            399,
+            202
+          ],
+          "at": [
+            80,
+            178
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            178,
+            399,
+            202
+          ],
+          "at": [
+            160,
+            177
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            178,
+            399,
+            202
+          ],
+          "at": [
+            240,
+            178
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            178,
+            399,
+            202
+          ],
+          "at": [
+            400,
+            178
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            178,
+            399,
+            202
+          ],
+          "at": [
+            480,
+            177
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            178,
+            399,
+            202
+          ],
+          "at": [
+            560,
+            178
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            258,
+            399,
+            281
+          ],
+          "at": [
+            0,
+            258
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            348,
+            282,
+            367,
+            284
+          ],
+          "at": [
+            28,
+            282
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            258,
+            399,
+            281
+          ],
+          "at": [
+            80,
+            258
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            348,
+            282,
+            367,
+            284
+          ],
+          "at": [
+            108,
+            282
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            258,
+            399,
+            281
+          ],
+          "at": [
+            160,
+            258
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            348,
+            282,
+            367,
+            284
+          ],
+          "at": [
+            188,
+            282
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            258,
+            399,
+            281
+          ],
+          "at": [
+            240,
+            258
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            348,
+            282,
+            367,
+            284
+          ],
+          "at": [
+            268,
+            282
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            258,
+            399,
+            281
+          ],
+          "at": [
+            400,
+            258
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            348,
+            282,
+            367,
+            284
+          ],
+          "at": [
+            428,
+            282
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            258,
+            399,
+            281
+          ],
+          "at": [
+            480,
+            258
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            348,
+            282,
+            367,
+            284
+          ],
+          "at": [
+            508,
+            282
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            320,
+            258,
+            399,
+            281
+          ],
+          "at": [
+            560,
+            258
+          ],
+          "reason": "Keep the reviewed hat brim, eyes, hair and beard consistent while retaining the original vertical head movement."
+        },
+        {
+          "operation": "copy_region",
+          "layer": "image",
+          "frames": [
+            1
+          ],
+          "source_layer": "image",
+          "source_frame": 1,
+          "region": [
+            348,
+            282,
+            367,
+            284
+          ],
+          "at": [
+            588,
+            282
+          ],
+          "reason": "Stabilize the lower beard and scarf inside the head region, leaving the surrounding shoulder poses intact."
+        }
+      ]
+    }
+  },
+  "review": {
+    "frames_reviewed": 48,
+    "notes": "Reviewed all 48 timed frames in four directions before and after exact PixelLab cleanup. Stabilized changing hat, eyes, beard and scarf details using reviewed native poses. Held planted idle boots steady and repeated the first rest pose at each idle seam. Generated vertical head movement is retained. Lower-face edits are restricted to the head/scarf region rather than surrounding shoulder poses. Every walking pixel from row 45 down is unchanged, preserving the generated arms, jacket, waist details, legs and shoes. All silhouettes remain connected and aligned on the common foot line. Minor jacket-edge, sleeve and belt-detail variation remains. Entry indices and a 120 ms settling hold are playback guidance, not separate generated transition clips. The furnished crypt is a staged local visual test without collision, navigation or prop interaction. Live browser rendering has not been verified.\n",
+    "walking_pixels_preserved_from_row": 45,
+    "live_browser_checked": false
+  }
+}
